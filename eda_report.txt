@@ -1,0 +1,37 @@
+
+==========================================
+EXPLORATORY DATA ANALYSIS REPORT
+==========================================
+
+Total Books               : 1000
+
+Number of Columns         : 5
+
+Average Price             : £35.07
+
+Highest Price             : £59.99
+
+Lowest Price              : £10.0
+
+Most Common Rating        : One
+
+Availability
+
+Availability
+In stock    1000
+
+Missing Values
+
+Title           0
+Price           0
+Rating          0
+Availability    0
+Scraped Date    0
+
+Duplicate Records
+
+0
+
+==========================================
+Project Completed Successfully
+==========================================
